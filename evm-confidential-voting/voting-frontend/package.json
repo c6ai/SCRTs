@@ -28,7 +28,7 @@
     "secure-random": "1.1.2",
     "web-vitals": "^2.1.4",
     "web3": "^4.4.0",
-    "webpack": "^5.89.0"
+    "webpack": "^5.105.4"
   },
   "scripts": {
     "start": "react-scripts start",
