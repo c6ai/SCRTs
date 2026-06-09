@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "devDependencies": {
-    "@nomicfoundation/hardhat-toolbox": "^2.0.2",
-    "hardhat": "^2.14.1"
+    "@nomicfoundation/hardhat-toolbox": "^7.0.0",
+    "hardhat": "^3.9.0"
   },
   "dependencies": {
     "@axelar-network/axelar-gmp-sdk-solidity": "^3.3.0",
